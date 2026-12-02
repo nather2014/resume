@@ -104,9 +104,9 @@ Java Developer with 8+ years of experience in enterprise application development
 
 ## Personal Projects
 
-- [Interview Tracker](https://interviewtracker.online/) — **Tech:** Go, PostgreSQL, HTML, CSS, JavaScript
+- **Interview Tracker:** https://interviewtracker.online/ — **Tech:** Go, PostgreSQL, HTML, CSS, JavaScript
 - Twitch Recorder — **Tech:** Python, Streamlink, FFmpeg, systemd
-- [Little Steps](https://littlesteps.space/) — **Tech:** Go, PostgreSQL, HTML, CSS, JavaScript
+- **Little Steps:** https://littlesteps.space/ — **Tech:** Go, PostgreSQL, HTML, CSS, JavaScript
 
 ## Education
 
